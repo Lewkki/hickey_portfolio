@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Luke R. Hickey</h1>
+      <nav>
+        <ul>
+          <li><a href="cover-letter.html">Cover Letter</a></li>
+          <li><a href="career-goals.html">Career Goals</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <h2>Professional Summary</h2>
+        <hr />
+        <br />
+
+        <p>
+          <span>Highly motivated 19-year-old</span> with experience in
+          <strong>customer service</strong>, <strong>leadership</strong>, and
+          <strong>business operations</strong>. Proven ability to manage teams,
+          oversee daily operations, and deliver excellent service in
+          <em>fast-paced environments</em>. Eager to apply strong work ethic and
+          skills in new challenges to contribute to business growth and
+          success.<br />
+        </p>
+      </section>
+
+      <section>
+        <h2>Work Experience</h2>
+        <article>
+          <h3>Shift Leader</h3>
+          <p><em>Dutch Brothers Coffee - April 2025 to Present</em></p>
+          <ul>
+            <li>
+              Supervising a team of 16 employees, ensuring smooth operations.
+            </li>
+            <li>
+              Training new staff on customer service and operational procedures.
+            </li>
+            <li>Managed inventory and supplies</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Owner and Operator</h3>
+          <p><em>Atomic Mobile Detailing - May 2024 to Present</em></p>
+          <ul>
+            <li>
+              Manage customer inquiries, appointments, and service scheduling.
+            </li>
+            <li>
+              Perform high-quality detailing services, ensuring customer
+              satisfaction.
+            </li>
+            <li>
+              Handle inventory, equipment maintenance, and business finances.
+            </li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Parts Driver</h3>
+          <p><em>Peterbilt - December 2024 to April 2025</em></p>
+          <ul>
+            <li>Deliver parts to customers efficiently</li>
+            <li>Build and maintain customer relationships</li>
+            <li>Assist warehouse with stocking inventory</li>
+            <li>Provide excellent customer service</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Front of the Store Attendant / Shift Leader</h3>
+          <p><em>Target - November 2021 to August 2024</em></p>
+          <ul>
+            <li>
+              Supervised cashiers, ensuring accurate and efficient transactions.
+            </li>
+            <li>Assisted customers with self-checkout and issues.</li>
+            <li>Monitored registers to prevent fraud and errors.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <ol>
+          <li>HTML5 & CSS</li>
+          <li>Customer Service</li>
+          <li>Team Leadership</li>
+          <li>Time Management</li>
+          <li>Problem-Solving</li>
+          <li>Attention to Detail</li>
+          <li>Fast Learner</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <table>
+          <caption>
+            Academic Degrees
+          </caption>
+          <thead>
+            <tr>
+              <th>Degree</th>
+              <th>School</th>
+              <th>Year Graduated</th>
+              <th>Location</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Bachelor of Science in Software Engineering</td>
+              <td>Western Governors University</td>
+              <td>Currently Attending</td>
+              <td>Salt Lake City, UT</td>
+            </tr>
+            <tr>
+              <td>High School Diploma</td>
+              <td>Richland High School</td>
+              <td>2024</td>
+              <td>Richland, WA</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <div id="current-date"></div>
+    </main>
+    <footer>
+      <p>&copy; 2025 Luke Hickey</p>
+    </footer>
+
+    <script>
+      const dateDiv = document.getElementById("curent-date");
+      const currentDate = new Date();
+      dateDiv.textContent = `Current Date: ${currentDate.toLocaleDateString()}`;
+
+      console.log("Resume page loaded successfully.");
+    </script>
+  </body>
+</html>
